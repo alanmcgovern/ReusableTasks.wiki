@@ -1,5 +1,7 @@
 # Profiling Results
 
+I ran a few tests to show the reduction in memory allocations when using `ReusableTask` instead of `Task`. The code snippets and a screenshot of the profiler results are shown below. 
+
 ## Scenario - Basic task
 
 ### Code:
